@@ -1,0 +1,773 @@
+2026-02-24 13:48:05,665 INFO Watching for file changes with StatReloader 681 
+2026-02-24 13:48:11,940 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-24 13:51:19,334 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-24 13:51:20,359 INFO Watching for file changes with StatReloader 681 
+2026-02-24 13:51:27,980 INFO Watching for file changes with StatReloader 681 
+2026-02-24 13:51:30,368 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-24 13:51:31,077 INFO Watching for file changes with StatReloader 681 
+2026-02-24 13:51:32,877 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-24 13:55:23,378 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\services\email_service.py changed, reloading. 265 
+2026-02-24 13:55:24,176 INFO Watching for file changes with StatReloader 681 
+2026-02-24 13:55:34,900 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\services\email_service.py changed, reloading. 265 
+2026-02-24 13:55:35,522 INFO Watching for file changes with StatReloader 681 
+2026-02-24 13:55:38,809 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\services\email_service.py changed, reloading. 265 
+2026-02-24 13:55:39,450 INFO Watching for file changes with StatReloader 681 
+2026-02-25 14:52:50,387 INFO Watching for file changes with StatReloader 681 
+2026-02-25 14:53:47,076 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\models\user.py changed, reloading. 265 
+2026-02-25 14:53:47,777 INFO Watching for file changes with StatReloader 681 
+2026-02-25 14:53:51,182 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\models\user.py changed, reloading. 265 
+2026-02-25 14:53:51,957 INFO Watching for file changes with StatReloader 681 
+2026-02-25 14:53:55,363 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\models\user.py changed, reloading. 265 
+2026-02-25 14:53:56,101 INFO Watching for file changes with StatReloader 681 
+2026-02-25 14:54:08,860 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\models\user.py changed, reloading. 265 
+2026-02-25 14:54:09,511 INFO Watching for file changes with StatReloader 681 
+2026-02-25 14:54:25,615 INFO Watching for file changes with StatReloader 681 
+2026-02-25 14:54:56,252 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\models\user.py changed, reloading. 265 
+2026-02-25 14:54:56,974 INFO Watching for file changes with StatReloader 681 
+2026-02-25 14:57:36,894 INFO Watching for file changes with StatReloader 681 
+2026-02-25 14:58:00,706 WARNING Bad Request: /api/v1/user-accounts/register/ 249 
+2026-02-25 14:58:00,707 WARNING "POST /api/v1/user-accounts/register/ HTTP/1.1" 400 165 249 
+2026-02-25 14:58:49,661 INFO Watching for file changes with StatReloader 681 
+2026-02-25 14:58:58,889 INFO "POST /api/v1/user-accounts/register/ HTTP/1.1" 201 148 249 
+2026-02-25 14:59:46,539 INFO "POST /api/v1/user-accounts/register/ HTTP/1.1" 201 161 249 
+2026-02-25 15:01:40,844 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-25 15:01:42,976 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:01:45,574 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-25 15:01:46,262 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:01:50,587 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-25 15:01:51,289 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:01:55,619 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-25 15:01:56,355 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:03:02,647 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-25 15:03:03,273 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:11:34,320 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:11:35,541 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:11:36,941 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:11:37,644 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:11:41,962 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:11:42,662 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:11:45,926 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:11:46,643 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:11:52,970 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:11:53,628 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:11:56,871 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:11:57,631 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:12:01,920 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:12:02,649 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:12:03,872 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:12:04,582 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:12:08,930 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:12:09,694 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:12:11,074 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:12:11,805 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:12:13,025 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:12:13,722 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:12:14,892 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:12:15,475 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:12:47,226 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:12:48,466 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:12:49,843 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:12:50,538 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:12:51,927 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:12:52,622 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:12:53,965 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-02-25 15:12:54,694 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:13:26,202 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-25 15:14:07,483 WARNING Unsupported Media Type: /api/v1/user-accounts/verify-otp/ 249 
+2026-02-25 15:14:07,483 WARNING "POST /api/v1/user-accounts/verify-otp/ HTTP/1.1" 415 62 249 
+2026-02-25 15:15:19,661 WARNING Bad Request: /api/v1/user-accounts/verify-otp/ 249 
+2026-02-25 15:15:19,662 WARNING "POST /api/v1/user-accounts/verify-otp/ HTTP/1.1" 400 118 249 
+2026-02-25 15:15:59,421 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:16:00,564 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:16:10,325 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:16:11,343 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:20:54,496 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:20:55,239 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:20:56,474 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:20:57,131 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:20:59,555 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:21:00,271 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:21:02,668 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:21:03,325 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:21:05,556 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:21:06,338 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:22:36,673 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:22:37,389 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:22:39,618 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:22:40,345 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:22:56,182 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:22:57,290 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:23:02,704 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:23:03,288 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:23:05,543 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:23:06,236 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:23:08,463 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:23:09,206 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:23:11,469 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:23:12,088 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:23:14,381 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:23:15,094 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:23:17,355 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:23:18,061 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:23:32,843 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:23:33,468 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:23:34,686 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:23:35,386 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:23:42,833 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:23:44,003 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:23:46,431 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:23:47,098 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:23:54,743 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:23:55,511 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:24:04,175 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:24:04,785 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:24:07,194 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:24:08,022 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:24:09,399 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:24:10,104 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:24:12,483 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:24:13,264 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:24:24,044 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:24:25,060 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:24:31,810 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-25 15:24:32,872 INFO Watching for file changes with StatReloader 681 
+2026-02-25 15:24:40,259 WARNING Bad Request: /api/v1/user-accounts/verify-otp/ 249 
+2026-02-25 15:24:40,260 WARNING "POST /api/v1/user-accounts/verify-otp/ HTTP/1.1" 400 106 249 
+2026-02-25 15:25:55,202 WARNING Bad Request: /api/v1/user-accounts/verify-otp/ 249 
+2026-02-25 15:25:55,202 WARNING "POST /api/v1/user-accounts/verify-otp/ HTTP/1.1" 400 94 249 
+2026-02-25 15:26:22,777 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-25 15:26:48,959 INFO "POST /api/v1/user-accounts/verify-otp/ HTTP/1.1" 200 88 249 
+2026-02-25 15:30:39,765 INFO "POST /api/v1/user-accounts/register/ HTTP/1.1" 201 161 249 
+2026-02-25 15:31:30,128 WARNING Unauthorized: /api/v1/user-accounts/login/ 249 
+2026-02-25 15:31:30,129 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 401 40 249 
+2026-02-25 15:31:43,884 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-02-25 15:33:41,549 WARNING Unauthorized: /api/v1/user-accounts/profile/ 249 
+2026-02-25 15:33:41,550 WARNING "GET /api/v1/user-accounts/profile/ HTTP/1.1" 401 172 249 
+2026-02-25 15:33:52,279 INFO "GET /api/v1/user-accounts/profile/ HTTP/1.1" 200 123 249 
+2026-02-25 15:34:17,864 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-25 15:35:04,119 WARNING Bad Request: /api/v1/user-accounts/verify-otp/ 249 
+2026-02-25 15:35:04,120 WARNING "POST /api/v1/user-accounts/verify-otp/ HTTP/1.1" 400 106 249 
+2026-02-25 15:35:14,532 WARNING Bad Request: /api/v1/user-accounts/verify-otp/ 249 
+2026-02-25 15:35:14,533 WARNING "POST /api/v1/user-accounts/verify-otp/ HTTP/1.1" 400 94 249 
+2026-02-25 15:35:26,490 INFO "POST /api/v1/user-accounts/verify-otp/ HTTP/1.1" 200 88 249 
+2026-02-25 15:40:08,015 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\config\views.py changed, reloading. 265 
+2026-02-25 15:40:08,662 INFO Watching for file changes with StatReloader 681 
+2026-03-10 14:36:43,869 INFO Watching for file changes with StatReloader 681 
+2026-03-10 14:36:47,940 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-03-10 14:37:57,223 INFO "POST /api/v1/user-accounts/verify-otp/ HTTP/1.1" 200 88 249 
+2026-03-10 14:38:40,989 WARNING Not Found: /api/v1/user-accounts/reset-password/ 249 
+2026-03-10 14:38:40,989 WARNING "PUT /api/v1/user-accounts/reset-password/ HTTP/1.1" 404 4906 249 
+2026-03-10 14:39:28,735 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailOtp\auth_api_project\authx\urls.py changed, reloading. 265 
+2026-03-10 14:39:29,146 INFO Watching for file changes with StatReloader 681 
+2026-03-10 14:39:33,668 WARNING Bad Request: /api/v1/user-accounts/reset-password/ 249 
+2026-03-10 14:39:33,668 WARNING "PUT /api/v1/user-accounts/reset-password/ HTTP/1.1" 400 99 249 
+2026-03-10 14:39:40,915 WARNING Bad Request: /api/v1/user-accounts/reset-password/ 249 
+2026-03-10 14:39:40,915 WARNING "PUT /api/v1/user-accounts/reset-password/ HTTP/1.1" 400 99 249 
+2026-03-10 14:39:47,081 WARNING Bad Request: /api/v1/user-accounts/reset-password/ 249 
+2026-03-10 14:39:47,081 WARNING "PUT /api/v1/user-accounts/reset-password/ HTTP/1.1" 400 99 249 
+2026-03-10 14:39:48,737 WARNING Bad Request: /api/v1/user-accounts/reset-password/ 249 
+2026-03-10 14:39:48,738 WARNING "PUT /api/v1/user-accounts/reset-password/ HTTP/1.1" 400 99 249 
+2026-03-10 14:39:56,802 WARNING Bad Request: /api/v1/user-accounts/reset-password/ 249 
+2026-03-10 14:39:56,802 WARNING "PUT /api/v1/user-accounts/reset-password/ HTTP/1.1" 400 94 249 
+2026-03-10 14:40:07,535 INFO "PUT /api/v1/user-accounts/reset-password/ HTTP/1.1" 200 81 249 
+2026-03-10 14:41:08,329 WARNING Unauthorized: /api/v1/user-accounts/login/ 249 
+2026-03-10 14:41:08,329 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 401 40 249 
+2026-03-10 14:41:13,515 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-05 13:57:48,538 INFO Watching for file changes with StatReloader 681 
+2026-04-05 13:58:04,621 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\auth_api_project\settings.py changed, reloading. 265 
+2026-04-05 13:58:21,554 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:00:05,391 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:06:57,387 INFO "POST /api/v1/user-accounts/register/ HTTP/1.1" 201 164 249 
+2026-04-05 14:11:31,973 WARNING Unauthorized: /api/v1/user-accounts/login/ 249 
+2026-04-05 14:11:31,973 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 401 40 249 
+2026-04-05 14:11:53,654 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-05 14:12:04,489 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_login_view.py changed, reloading. 265 
+2026-04-05 14:12:05,214 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:12:12,369 WARNING Unauthorized: /api/v1/user-accounts/login/ 249 
+2026-04-05 14:12:12,370 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 401 37 249 
+2026-04-05 14:12:21,309 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-05 14:16:26,574 WARNING Unauthorized: /api/v1/user-accounts/profile/ 249 
+2026-04-05 14:16:26,575 WARNING "POST /api/v1/user-accounts/profile/ HTTP/1.1" 401 58 249 
+2026-04-05 14:16:34,985 WARNING Unauthorized: /api/v1/user-accounts/profile/ 249 
+2026-04-05 14:16:34,986 WARNING "GET /api/v1/user-accounts/profile/ HTTP/1.1" 401 58 249 
+2026-04-05 14:17:58,751 WARNING Unauthorized: /api/v1/user-accounts/profile/ 249 
+2026-04-05 14:17:58,752 WARNING "GET /api/v1/user-accounts/profile/ HTTP/1.1" 401 58 249 
+2026-04-05 14:19:57,121 WARNING Unauthorized: /api/v1/user-accounts/profile/ 249 
+2026-04-05 14:19:57,121 WARNING "GET /api/v1/user-accounts/profile/ HTTP/1.1" 401 58 249 
+2026-04-05 14:19:59,743 WARNING Unauthorized: /api/v1/user-accounts/profile/ 249 
+2026-04-05 14:19:59,744 WARNING "GET /api/v1/user-accounts/profile/ HTTP/1.1" 401 58 249 
+2026-04-05 14:20:41,812 INFO "GET /api/v1/user-accounts/profile/ HTTP/1.1" 200 125 249 
+2026-04-05 14:22:07,046 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\auth_api_project\settings.py changed, reloading. 265 
+2026-04-05 14:22:07,929 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:22:10,367 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\auth_api_project\settings.py changed, reloading. 265 
+2026-04-05 14:22:11,148 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:22:36,306 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\auth_api_project\settings.py changed, reloading. 265 
+2026-04-05 14:22:37,015 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:22:37,809 INFO "GET /api/v1/user-accounts/profile/ HTTP/1.1" 200 125 249 
+2026-04-05 14:23:00,624 INFO "GET /api/v1/user-accounts/profile/ HTTP/1.1" 200 125 249 
+2026-04-05 14:23:21,376 INFO "GET /api/v1/user-accounts/profile/ HTTP/1.1" 200 125 249 
+2026-04-05 14:23:28,815 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\auth_api_project\settings.py changed, reloading. 265 
+2026-04-05 14:23:29,604 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:23:33,752 INFO "GET /api/v1/user-accounts/profile/ HTTP/1.1" 200 125 249 
+2026-04-05 14:23:42,172 INFO "GET /api/v1/user-accounts/profile/ HTTP/1.1" 200 125 249 
+2026-04-05 14:23:51,172 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:24:00,328 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-05 14:24:46,475 INFO "GET /api/v1/user-accounts/profile/ HTTP/1.1" 200 125 249 
+2026-04-05 14:25:32,045 WARNING Unauthorized: /api/v1/user-accounts/profile/ 249 
+2026-04-05 14:25:32,046 WARNING "GET /api/v1/user-accounts/profile/ HTTP/1.1" 401 172 249 
+2026-04-05 14:30:19,495 WARNING Unauthorized: /api/v1/user-accounts/profile/ 249 
+2026-04-05 14:30:19,496 WARNING "GET /api/v1/user-accounts/profile/ HTTP/1.1" 401 172 249 
+2026-04-05 14:30:28,390 WARNING Not Found: /api/v1/user-accounts/refresh_token/ 249 
+2026-04-05 14:30:28,390 WARNING "POST /api/v1/user-accounts/refresh_token/ HTTP/1.1" 404 4882 249 
+2026-04-05 14:30:51,408 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:30:51,408 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:31:25,313 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:31:25,314 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:31:57,710 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:31:57,711 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:32:55,739 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:32:55,739 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 176 249 
+2026-04-05 14:33:26,751 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:33:26,752 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:33:38,293 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:33:38,294 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:33:46,670 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-05 14:34:12,809 INFO "GET /api/v1/user-accounts/profile/ HTTP/1.1" 200 125 249 
+2026-04-05 14:36:05,849 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:36:05,850 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:36:27,660 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:36:27,661 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 176 249 
+2026-04-05 14:37:05,313 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:37:16,909 WARNING Unauthorized: /api/v1/user-accounts/login/ 249 
+2026-04-05 14:37:16,909 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 401 37 249 
+2026-04-05 14:37:40,510 WARNING Unauthorized: /api/v1/user-accounts/login/ 249 
+2026-04-05 14:37:40,511 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 401 37 249 
+2026-04-05 14:38:17,433 INFO "POST /api/v1/user-accounts/register/ HTTP/1.1" 201 158 249 
+2026-04-05 14:38:33,876 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-05 14:38:44,950 WARNING Unauthorized: /api/v1/user-accounts/profile/ 249 
+2026-04-05 14:38:44,951 WARNING "GET /api/v1/user-accounts/profile/ HTTP/1.1" 401 172 249 
+2026-04-05 14:38:54,247 INFO "GET /api/v1/user-accounts/profile/ HTTP/1.1" 200 119 249 
+2026-04-05 14:39:38,774 WARNING Unauthorized: /api/v1/user-accounts/profile/ 249 
+2026-04-05 14:39:38,774 WARNING "GET /api/v1/user-accounts/profile/ HTTP/1.1" 401 172 249 
+2026-04-05 14:39:44,854 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:39:44,854 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:40:08,233 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:40:08,234 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 172 249 
+2026-04-05 14:40:30,623 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:40:30,624 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 176 249 
+2026-04-05 14:40:47,203 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:40:47,204 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:50:18,682 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:50:18,683 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:52:46,933 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:52:46,934 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:53:14,031 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:53:14,032 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:53:15,743 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:53:15,743 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:53:36,817 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:53:36,817 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 172 249 
+2026-04-05 14:53:41,849 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:53:41,850 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:54:06,053 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-05 14:54:22,940 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:54:22,941 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:54:25,098 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:54:25,098 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 14:55:50,689 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 14:55:51,714 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:55:56,109 ERROR Cannot assign "<django.contrib.auth.models.AnonymousUser object at 0x000001E4DFC60590>": "OutstandingToken.user" must be a "User" instance. 83 
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py", line 53, in post
+    new_refresh = RefreshToken.for_user(request.user)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework_simplejwt\tokens.py", line 344, in for_user
+    OutstandingToken.objects.create(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        user=user,
+        ^^^^^^^^^^
+    ...<3 lines>...
+        expires_at=datetime_from_epoch(exp),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\db\models\query.py", line 667, in create
+    obj = self.model(**kwargs)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\db\models\base.py", line 566, in __init__
+    _setattr(self, field.name, rel_obj)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\db\models\fields\related_descriptors.py", line 287, in __set__
+    raise ValueError(
+    ...<7 lines>...
+    )
+ValueError: Cannot assign "<django.contrib.auth.models.AnonymousUser object at 0x000001E4DFC60590>": "OutstandingToken.user" must be a "User" instance.
+2026-04-05 14:55:56,250 ERROR Internal Server Error: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:55:56,250 ERROR "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 500 76 249 
+2026-04-05 14:55:58,161 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:55:58,161 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 54 249 
+2026-04-05 14:56:00,124 WARNING Bad Request: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:56:00,125 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 400 80 249 
+2026-04-05 14:56:52,145 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 14:56:53,092 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:56:58,621 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 14:56:59,598 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:57:14,406 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 14:57:15,328 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:57:19,812 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 14:57:20,750 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:57:24,390 WARNING Bad Request: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:57:24,390 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 400 80 249 
+2026-04-05 14:57:26,083 WARNING Bad Request: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:57:26,083 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 400 80 249 
+2026-04-05 14:57:37,222 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:57:42,647 WARNING Bad Request: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:57:42,648 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 400 80 249 
+2026-04-05 14:57:49,615 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-05 14:58:14,711 INFO "GET /api/v1/user-accounts/profile/ HTTP/1.1" 200 121 249 
+2026-04-05 14:58:22,115 ERROR Cannot assign "<django.contrib.auth.models.AnonymousUser object at 0x0000014101EFA190>": "OutstandingToken.user" must be a "User" instance. 85 
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py", line 55, in post
+    new_refresh = RefreshToken.for_user(request.user)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework_simplejwt\tokens.py", line 344, in for_user
+    OutstandingToken.objects.create(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        user=user,
+        ^^^^^^^^^^
+    ...<3 lines>...
+        expires_at=datetime_from_epoch(exp),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\db\models\query.py", line 667, in create
+    obj = self.model(**kwargs)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\db\models\base.py", line 566, in __init__
+    _setattr(self, field.name, rel_obj)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\db\models\fields\related_descriptors.py", line 287, in __set__
+    raise ValueError(
+    ...<7 lines>...
+    )
+ValueError: Cannot assign "<django.contrib.auth.models.AnonymousUser object at 0x0000014101EFA190>": "OutstandingToken.user" must be a "User" instance.
+2026-04-05 14:58:22,119 ERROR Internal Server Error: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:58:22,119 ERROR "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 500 76 249 
+2026-04-05 14:58:29,087 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:58:29,088 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 54 249 
+2026-04-05 14:58:32,196 WARNING Bad Request: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:58:32,196 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 400 80 249 
+2026-04-05 14:58:33,931 WARNING Bad Request: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 14:58:33,931 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 400 80 249 
+2026-04-05 14:58:43,375 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 14:58:44,198 INFO Watching for file changes with StatReloader 681 
+2026-04-05 14:58:47,703 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 14:58:48,635 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:00:11,746 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 15:00:12,637 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:00:16,001 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 15:00:16,872 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:00:24,358 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 15:00:25,342 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:00:27,651 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 15:00:28,529 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:00:34,122 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 15:00:35,114 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:00:44,785 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:00:49,777 WARNING Bad Request: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 15:00:49,777 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 400 80 249 
+2026-04-05 15:00:51,319 WARNING Bad Request: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 15:00:51,319 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 400 80 249 
+2026-04-05 15:00:52,792 WARNING Bad Request: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 15:00:52,793 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 400 80 249 
+2026-04-05 15:01:03,101 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-05 15:01:09,380 ERROR Cannot assign "<django.contrib.auth.models.AnonymousUser object at 0x0000025CE003F770>": "OutstandingToken.user" must be a "User" instance. 86 
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py", line 56, in post
+    new_refresh = RefreshToken.for_user(request.user)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework_simplejwt\tokens.py", line 344, in for_user
+    OutstandingToken.objects.create(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        user=user,
+        ^^^^^^^^^^
+    ...<3 lines>...
+        expires_at=datetime_from_epoch(exp),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\db\models\manager.py", line 87, in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\db\models\query.py", line 667, in create
+    obj = self.model(**kwargs)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\db\models\base.py", line 566, in __init__
+    _setattr(self, field.name, rel_obj)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\db\models\fields\related_descriptors.py", line 287, in __set__
+    raise ValueError(
+    ...<7 lines>...
+    )
+ValueError: Cannot assign "<django.contrib.auth.models.AnonymousUser object at 0x0000025CE003F770>": "OutstandingToken.user" must be a "User" instance.
+2026-04-05 15:01:09,386 ERROR Internal Server Error: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 15:01:09,386 ERROR "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 500 76 249 
+2026-04-05 15:01:54,687 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 15:01:54,688 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 54 249 
+2026-04-05 15:02:12,860 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 15:02:13,704 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:04:09,964 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-05 15:04:27,685 WARNING Unauthorized: /api/v1/user-accounts/refresh-token/ 249 
+2026-04-05 15:04:27,685 WARNING "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 401 58 249 
+2026-04-05 15:07:09,151 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 15:07:09,925 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:07:15,462 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 15:07:16,479 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:07:30,387 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 15:07:31,243 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:07:34,733 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 15:07:35,687 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:07:39,008 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 15:07:39,950 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:08:35,012 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 15:08:35,920 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:08:40,610 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-04-05 15:08:41,449 INFO Watching for file changes with StatReloader 681 
+2026-04-05 15:08:52,628 INFO "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 200 307 249 
+2026-04-07 14:06:29,096 INFO Watching for file changes with StatReloader 681 
+2026-04-07 14:06:34,253 INFO Watching for file changes with StatReloader 681 
+2026-04-07 14:06:40,796 WARNING Not Found: /swagger/ 249 
+2026-04-07 14:06:40,796 WARNING "GET /swagger/ HTTP/1.1" 404 2377 249 
+2026-04-07 14:06:41,084 WARNING Not Found: /favicon.ico 249 
+2026-04-07 14:06:41,085 WARNING "GET /favicon.ico HTTP/1.1" 404 2386 249 
+2026-04-07 14:08:11,096 WARNING Not Found: /register/ 249 
+2026-04-07 14:08:11,096 WARNING "POST /register/ HTTP/1.1" 404 2381 249 
+2026-04-07 14:09:22,484 WARNING Bad Request: /api/v1/user-accounts/register/ 249 
+2026-04-07 14:09:22,485 WARNING "POST /api/v1/user-accounts/register/ HTTP/1.1" 400 293 249 
+2026-04-07 14:09:41,668 WARNING Not Found: /swagger/ 249 
+2026-04-07 14:09:41,669 WARNING "GET /swagger/ HTTP/1.1" 404 2377 249 
+2026-04-07 14:16:08,949 ERROR JSON parse error - Expecting value: line 7 column 11 (char 193) 25 
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\parsers.py", line 66, in parse
+    return json.load(decoded_stream, parse_constant=parse_constant)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\utils\json.py", line 31, in load
+    return json.load(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\json\__init__.py", line 293, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "C:\Program Files\Python313\Lib\json\__init__.py", line 359, in loads
+    return cls(**kw).decode(s)
+           ~~~~~~~~~~~~~~~~^^^
+  File "C:\Program Files\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 7 column 11 (char 193)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_registration_view.py", line 19, in post
+    serializer = UserRegistrationSerializer(data=request.data)
+                                                 ^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 221, in data
+    self._load_data_and_files()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 284, in _load_data_and_files
+    self._data, self._files = self._parse()
+                              ~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 359, in _parse
+    parsed = parser.parse(stream, media_type, self.parser_context)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\parsers.py", line 68, in parse
+    raise ParseError('JSON parse error - %s' % str(exc))
+rest_framework.exceptions.ParseError: JSON parse error - Expecting value: line 7 column 11 (char 193)
+2026-04-07 14:16:09,034 ERROR Internal Server Error: /api/v1/user-accounts/register/ 249 
+2026-04-07 14:16:09,034 ERROR "POST /api/v1/user-accounts/register/?username=Sahana HTTP/1.1" 500 76 249 
+2026-04-07 14:16:29,160 INFO "POST /api/v1/user-accounts/register/?username=Sahana HTTP/1.1" 201 166 249 
+2026-04-07 14:17:10,940 ERROR JSON parse error - Illegal trailing comma before end of object: line 6 column 37 (char 180) 25 
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\parsers.py", line 66, in parse
+    return json.load(decoded_stream, parse_constant=parse_constant)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\utils\json.py", line 31, in load
+    return json.load(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\json\__init__.py", line 293, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "C:\Program Files\Python313\Lib\json\__init__.py", line 359, in loads
+    return cls(**kw).decode(s)
+           ~~~~~~~~~~~~~~~~^^^
+  File "C:\Program Files\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Illegal trailing comma before end of object: line 6 column 37 (char 180)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_registration_view.py", line 19, in post
+    serializer = UserRegistrationSerializer(data=request.data)
+                                                 ^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 221, in data
+    self._load_data_and_files()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 284, in _load_data_and_files
+    self._data, self._files = self._parse()
+                              ~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 359, in _parse
+    parsed = parser.parse(stream, media_type, self.parser_context)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\parsers.py", line 68, in parse
+    raise ParseError('JSON parse error - %s' % str(exc))
+rest_framework.exceptions.ParseError: JSON parse error - Illegal trailing comma before end of object: line 6 column 37 (char 180)
+2026-04-07 14:17:10,941 ERROR Internal Server Error: /api/v1/user-accounts/register/ 249 
+2026-04-07 14:17:10,942 ERROR "POST /api/v1/user-accounts/register/?username=Sahana HTTP/1.1" 500 76 249 
+2026-04-07 14:17:24,318 WARNING Bad Request: /api/v1/user-accounts/register/ 249 
+2026-04-07 14:17:24,319 WARNING "POST /api/v1/user-accounts/register/?username=Sahana HTTP/1.1" 400 198 249 
+2026-04-07 14:17:42,363 WARNING Bad Request: /api/v1/user-accounts/register/ 249 
+2026-04-07 14:17:42,363 WARNING "POST /api/v1/user-accounts/register/?username=Sahana HTTP/1.1" 400 165 249 
+2026-04-07 14:18:02,761 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\auth_api_project\settings.py changed, reloading. 265 
+2026-04-07 14:18:03,678 INFO Watching for file changes with StatReloader 681 
+2026-04-07 14:23:37,301 ERROR Unsupported media type "text/plain" in request. 68 
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_login_view.py", line 32, in post
+    serializer = UserLoginSerializer(data=request.data)
+                                          ^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 221, in data
+    self._load_data_and_files()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 284, in _load_data_and_files
+    self._data, self._files = self._parse()
+                              ~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 356, in _parse
+    raise exceptions.UnsupportedMediaType(media_type)
+rest_framework.exceptions.UnsupportedMediaType: Unsupported media type "text/plain" in request.
+2026-04-07 14:23:37,304 ERROR Internal Server Error: /api/v1/user-accounts/login/ 249 
+2026-04-07 14:23:37,305 ERROR "POST /api/v1/user-accounts/login/?username=Sahana HTTP/1.1" 500 76 249 
+2026-04-07 14:28:32,654 ERROR Unsupported media type "text/plain" in request. 68 
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_login_view.py", line 32, in post
+    serializer = UserLoginSerializer(data=request.data)
+                                          ^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 221, in data
+    self._load_data_and_files()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 284, in _load_data_and_files
+    self._data, self._files = self._parse()
+                              ~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 356, in _parse
+    raise exceptions.UnsupportedMediaType(media_type)
+rest_framework.exceptions.UnsupportedMediaType: Unsupported media type "text/plain" in request.
+2026-04-07 14:28:32,655 ERROR Internal Server Error: /api/v1/user-accounts/login/ 249 
+2026-04-07 14:28:32,656 ERROR "POST /api/v1/user-accounts/login/?username=Sahana HTTP/1.1" 500 76 249 
+2026-04-07 14:29:05,922 ERROR Unsupported media type "text/plain" in request. 68 
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_login_view.py", line 32, in post
+    serializer = UserLoginSerializer(data=request.data)
+                                          ^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 221, in data
+    self._load_data_and_files()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 284, in _load_data_and_files
+    self._data, self._files = self._parse()
+                              ~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 356, in _parse
+    raise exceptions.UnsupportedMediaType(media_type)
+rest_framework.exceptions.UnsupportedMediaType: Unsupported media type "text/plain" in request.
+2026-04-07 14:29:05,923 ERROR Internal Server Error: /api/v1/user-accounts/login/ 249 
+2026-04-07 14:29:05,924 ERROR "POST /api/v1/user-accounts/login/?username=Sahana HTTP/1.1" 500 76 249 
+2026-04-07 14:29:33,782 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-07 14:30:09,502 WARNING Unauthorized: /api/v1/user-accounts/login/ 249 
+2026-04-07 14:30:09,502 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 401 37 249 
+2026-04-07 14:30:21,305 ERROR JSON parse error - Expecting value: line 2 column 14 (char 16) 68 
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\parsers.py", line 66, in parse
+    return json.load(decoded_stream, parse_constant=parse_constant)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\utils\json.py", line 31, in load
+    return json.load(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\json\__init__.py", line 293, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "C:\Program Files\Python313\Lib\json\__init__.py", line 359, in loads
+    return cls(**kw).decode(s)
+           ~~~~~~~~~~~~~~~~^^^
+  File "C:\Program Files\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\json\decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 2 column 14 (char 16)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_login_view.py", line 32, in post
+    serializer = UserLoginSerializer(data=request.data)
+                                          ^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 221, in data
+    self._load_data_and_files()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 284, in _load_data_and_files
+    self._data, self._files = self._parse()
+                              ~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 359, in _parse
+    parsed = parser.parse(stream, media_type, self.parser_context)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\parsers.py", line 68, in parse
+    raise ParseError('JSON parse error - %s' % str(exc))
+rest_framework.exceptions.ParseError: JSON parse error - Expecting value: line 2 column 14 (char 16)
+2026-04-07 14:30:21,310 ERROR Internal Server Error: /api/v1/user-accounts/login/ 249 
+2026-04-07 14:30:21,310 ERROR "POST /api/v1/user-accounts/login/ HTTP/1.1" 500 76 249 
+2026-04-07 14:30:31,144 ERROR JSON parse error - Expecting ',' delimiter: line 3 column 5 (char 24) 68 
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\parsers.py", line 66, in parse
+    return json.load(decoded_stream, parse_constant=parse_constant)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\utils\json.py", line 31, in load
+    return json.load(*args, **kwargs)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\json\__init__.py", line 293, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "C:\Program Files\Python313\Lib\json\__init__.py", line 359, in loads
+    return cls(**kw).decode(s)
+           ~~~~~~~~~~~~~~~~^^^
+  File "C:\Program Files\Python313\Lib\json\decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python313\Lib\json\decoder.py", line 361, in raw_decode
+    obj, end = self.scan_once(s, idx)
+               ~~~~~~~~~~~~~~^^^^^^^^
+json.decoder.JSONDecodeError: Expecting ',' delimiter: line 3 column 5 (char 24)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\authx\views\user_login_view.py", line 32, in post
+    serializer = UserLoginSerializer(data=request.data)
+                                          ^^^^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 221, in data
+    self._load_data_and_files()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 284, in _load_data_and_files
+    self._data, self._files = self._parse()
+                              ~~~~~~~~~~~^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\request.py", line 359, in _parse
+    parsed = parser.parse(stream, media_type, self.parser_context)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\rest_framework\parsers.py", line 68, in parse
+    raise ParseError('JSON parse error - %s' % str(exc))
+rest_framework.exceptions.ParseError: JSON parse error - Expecting ',' delimiter: line 3 column 5 (char 24)
+2026-04-07 14:30:31,147 ERROR Internal Server Error: /api/v1/user-accounts/login/ 249 
+2026-04-07 14:30:31,147 ERROR "POST /api/v1/user-accounts/login/ HTTP/1.1" 500 76 249 
+2026-04-07 14:30:37,100 WARNING Bad Request: /api/v1/user-accounts/login/ 249 
+2026-04-07 14:30:37,101 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 400 93 249 
+2026-04-07 14:31:13,572 WARNING Bad Request: /api/v1/user-accounts/login/ 249 
+2026-04-07 14:31:13,572 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 400 106 249 
+2026-04-07 14:31:31,990 WARNING Bad Request: /api/v1/user-accounts/login/ 249 
+2026-04-07 14:31:31,990 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 400 89 249 
+2026-04-07 14:31:53,858 WARNING Unauthorized: /api/v1/user-accounts/login/ 249 
+2026-04-07 14:31:53,858 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 401 37 249 
+2026-04-07 14:32:03,707 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-07 14:34:02,114 WARNING Unauthorized: /api/v1/user-accounts/profile/ 249 
+2026-04-07 14:34:02,114 WARNING "GET /api/v1/user-accounts/profile/ HTTP/1.1" 401 58 249 
+2026-04-07 14:36:52,416 INFO "GET /api/v1/user-accounts/profile/ HTTP/1.1" 200 127 249 
+2026-04-07 14:40:12,109 WARNING Bad Request: /api/v1/user-accounts/register/ 249 
+2026-04-07 14:40:12,110 WARNING "POST /api/v1/user-accounts/register/?username=Sahana HTTP/1.1" 400 116 249 
+2026-04-07 14:40:21,666 WARNING Bad Request: /api/v1/user-accounts/register/ 249 
+2026-04-07 14:40:21,667 WARNING "POST /api/v1/user-accounts/register/?username=Sahana HTTP/1.1" 400 116 249 
+2026-04-07 14:40:37,434 INFO "POST /api/v1/user-accounts/register/?username=Sahana HTTP/1.1" 201 166 249 
+2026-04-07 14:49:07,728 WARNING Unauthorized: /api/v1/user-accounts/profile/ 249 
+2026-04-07 14:49:07,728 WARNING "GET /api/v1/user-accounts/profile/ HTTP/1.1" 401 172 249 
+2026-04-07 14:49:28,825 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-07 14:50:04,377 INFO "GET /api/v1/user-accounts/profile/ HTTP/1.1" 200 127 249 
+2026-04-07 14:50:24,411 INFO "PUT /api/v1/user-accounts/change-password/ HTTP/1.1" 200 83 249 
+2026-04-07 14:50:49,797 WARNING Unauthorized: /api/v1/user-accounts/login/ 249 
+2026-04-07 14:50:49,798 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 401 37 249 
+2026-04-07 14:50:59,001 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-04-07 14:52:19,812 WARNING Not Found: /api/v1/user-accounts/change-password/ 249 
+2026-04-07 14:52:19,813 WARNING "PUT /api/v1/user-accounts/change-password/ HTTP/1.1" 404 104 249 
+2026-04-07 14:52:37,175 WARNING Not Found: /api/v1/user-accounts/change-password/ 249 
+2026-04-07 14:52:37,175 WARNING "PUT /api/v1/user-accounts/change-password/ HTTP/1.1" 404 129 249 
+2026-04-07 14:56:44,619 WARNING Method Not Allowed: /api/v1/user-accounts/reset-password/ 249 
+2026-04-07 14:56:44,620 WARNING "POST /api/v1/user-accounts/reset-password/ HTTP/1.1" 405 41 249 
+2026-04-07 14:57:06,381 WARNING Bad Request: /api/v1/user-accounts/reset-password/ 249 
+2026-04-07 14:57:06,381 WARNING "PUT /api/v1/user-accounts/reset-password/ HTTP/1.1" 400 189 249 
+2026-04-07 14:57:56,281 WARNING Bad Request: /api/v1/user-accounts/email-send-reset-password/ 249 
+2026-04-07 14:57:56,282 WARNING "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 400 102 249 
+2026-04-07 14:58:43,088 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-04-07 15:02:29,829 ERROR Internal Server Error: /api/v1/user-accounts/verify-otp 249 
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+    ...<9 lines>...
+    )
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 192.168.18.10:7000/api/v1/user-accounts/verify-otp/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+2026-04-07 15:02:29,831 ERROR "POST /api/v1/user-accounts/verify-otp HTTP/1.1" 500 71183 249 
+2026-04-07 15:02:45,462 WARNING Bad Request: /api/v1/user-accounts/verify-otp/ 249 
+2026-04-07 15:02:45,462 WARNING "POST /api/v1/user-accounts/verify-otp/ HTTP/1.1" 400 106 249 
+2026-04-07 15:03:02,490 WARNING Bad Request: /api/v1/user-accounts/verify-otp/ 249 
+2026-04-07 15:03:02,490 WARNING "POST /api/v1/user-accounts/verify-otp/ HTTP/1.1" 400 94 249 
+2026-04-07 15:03:40,583 INFO "POST /api/v1/user-accounts/verify-otp/ HTTP/1.1" 200 88 249 
+2026-04-07 15:07:04,236 WARNING Method Not Allowed: /api/v1/user-accounts/reset-password/ 249 
+2026-04-07 15:07:04,237 WARNING "POST /api/v1/user-accounts/reset-password/ HTTP/1.1" 405 41 249 
+2026-04-07 15:07:14,490 WARNING Bad Request: /api/v1/user-accounts/reset-password/ 249 
+2026-04-07 15:07:14,491 WARNING "PUT /api/v1/user-accounts/reset-password/ HTTP/1.1" 400 99 249 
+2026-04-07 15:08:42,832 INFO "PUT /api/v1/user-accounts/reset-password/ HTTP/1.1" 200 81 249 
+2026-04-07 15:13:37,627 ERROR Internal Server Error: /api/v1/user-accounts/refresh-token 249 
+Traceback (most recent call last):
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\utils\deprecation.py", line 311, in __call__
+    response = self.process_response(request, response)
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\middleware\common.py", line 109, in process_response
+    self.get_full_path_with_slash(request)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\myenv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+    ...<9 lines>...
+    )
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 192.168.18.10:7000/api/v1/user-accounts/refresh-token/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+2026-04-07 15:13:37,628 ERROR "POST /api/v1/user-accounts/refresh-token HTTP/1.1" 500 71076 249 
+2026-04-07 15:13:42,702 INFO "POST /api/v1/user-accounts/refresh-token/ HTTP/1.1" 200 307 249 
+2026-04-07 15:13:59,221 WARNING Unauthorized: /api/v1/user-accounts/login/ 249 
+2026-04-07 15:13:59,221 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 401 37 249 
+2026-04-23 11:00:15,492 INFO Watching for file changes with StatReloader 681 
+2026-04-23 11:03:28,136 INFO "OPTIONS /api/v1/user-accounts/login/ HTTP/1.1" 200 0 249 
+2026-04-23 11:03:36,530 INFO "OPTIONS /api/v1/user-accounts/login/ HTTP/1.1" 200 0 249 
+2026-04-23 11:05:49,103 INFO Watching for file changes with StatReloader 681 
+2026-04-23 11:06:00,712 INFO "OPTIONS /api/v1/user-accounts/login/ HTTP/1.1" 200 0 249 
+2026-04-23 11:06:57,005 INFO "OPTIONS /api/v1/user-accounts/login/ HTTP/1.1" 200 0 249 
+2026-04-23 11:07:12,020 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\auth_api_project\settings.py changed, reloading. 265 
+2026-04-23 11:07:13,016 INFO Watching for file changes with StatReloader 681 
+2026-04-23 11:07:18,329 INFO "OPTIONS /api/v1/user-accounts/login/ HTTP/1.1" 200 0 249 
+2026-04-23 11:07:46,574 INFO E:\Complete DRF\Week3\JWTAuthDRFResetEmailOtp\auth_api_project\auth_api_project\settings.py changed, reloading. 265 
+2026-04-23 11:07:47,800 INFO Watching for file changes with StatReloader 681 
+2026-04-23 11:07:53,174 INFO Watching for file changes with StatReloader 681 
+2026-04-23 11:08:10,241 INFO "OPTIONS /api/v1/user-accounts/login/ HTTP/1.1" 200 0 249 
+2026-04-23 11:08:10,311 WARNING Bad Request: /api/v1/user-accounts/login/ 249 
+2026-04-23 11:08:10,312 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 400 89 249 
+2026-04-23 11:08:38,690 WARNING Bad Request: /api/v1/user-accounts/login/ 249 
+2026-04-23 11:08:38,690 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 400 89 249 
+2026-04-23 11:10:14,513 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 

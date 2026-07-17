@@ -1,0 +1,147 @@
+2026-02-22 10:18:43,901 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-02-22 10:18:44,331 INFO Watching for file changes with StatReloader 681 
+2026-02-22 10:18:46,600 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-02-22 10:18:47,030 INFO Watching for file changes with StatReloader 681 
+2026-02-22 10:18:49,309 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-02-22 10:18:49,750 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:27:35,502 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\services\email_service.py changed, reloading. 265 
+2026-02-22 11:27:37,505 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:29:35,522 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-22 11:29:36,248 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:32:13,202 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-22 11:32:14,314 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:32:59,800 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-22 11:33:00,940 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:33:19,308 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-22 11:33:20,220 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:34:03,522 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-22 11:34:04,231 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:45:48,278 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-22 11:45:48,992 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:45:50,360 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-22 11:45:51,068 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:46:21,639 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-22 11:46:22,754 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:47:09,956 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-22 11:47:11,019 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:47:12,525 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-22 11:47:13,152 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:47:58,686 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-22 11:47:59,841 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:48:04,351 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-22 11:48:05,049 INFO Watching for file changes with StatReloader 681 
+2026-02-22 11:48:06,362 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-22 11:48:07,050 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:01:13,848 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\auth_api_project\settings.py changed, reloading. 265 
+2026-02-22 12:05:02,478 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:05:14,853 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-22 12:06:29,233 WARNING Bad Request: /api/v1/user-accounts/reset-password/Ng/d46ytw-6089e5438b4ee5045f55f92eecf46df6/ 249 
+2026-02-22 12:06:29,233 WARNING "PUT /api/v1/user-accounts/reset-password/Ng/d46ytw-6089e5438b4ee5045f55f92eecf46df6/ HTTP/1.1" 400 33 249 
+2026-02-22 12:07:30,349 INFO "PUT /api/v1/user-accounts/reset-password/Ng/d4ehkq-2101b6f88cd4cc5d5e20a3ebc7c26ffc/ HTTP/1.1" 200 81 249 
+2026-02-22 12:07:38,304 WARNING Unauthorized: /api/v1/user-accounts/login/ 249 
+2026-02-22 12:07:38,304 WARNING "POST /api/v1/user-accounts/login/ HTTP/1.1" 401 40 249 
+2026-02-22 12:07:48,418 INFO "POST /api/v1/user-accounts/login/ HTTP/1.1" 200 294 249 
+2026-02-22 12:12:19,082 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-22 12:12:20,315 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:26:59,395 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:27:28,770 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\views\token_refresh_view.py changed, reloading. 265 
+2026-02-22 12:27:29,495 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:28:23,112 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\serializer\user_reset_password_serializer.py changed, reloading. 265 
+2026-02-22 12:28:24,249 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:42:42,622 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:43:02,457 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-22 12:43:53,279 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\services\email_service.py changed, reloading. 265 
+2026-02-22 12:43:54,089 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:44:12,067 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\services\email_service.py changed, reloading. 265 
+2026-02-22 12:44:12,841 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:44:15,140 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\services\email_service.py changed, reloading. 265 
+2026-02-22 12:44:15,919 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:44:21,382 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\services\email_service.py changed, reloading. 265 
+2026-02-22 12:44:22,224 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:44:42,340 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-22 12:44:43,080 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:44:46,538 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-22 12:44:47,263 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:45:00,351 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:45:05,440 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-22 12:46:07,366 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-22 12:46:08,084 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:46:13,619 INFO E:\RestApiYoutube\JWTAuthDRFTesting\auth_api_project\authx\services\email_service.py changed, reloading. 265 
+2026-02-22 12:46:14,356 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:46:18,702 INFO Watching for file changes with StatReloader 681 
+2026-02-22 12:46:29,021 WARNING Unauthorized: /api/v1/user-accounts/profile/ 249 
+2026-02-22 12:46:29,022 WARNING "GET /api/v1/user-accounts/profile/ HTTP/1.1" 401 172 249 
+2026-02-22 12:46:37,726 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-22 12:49:31,909 INFO "PUT /api/v1/user-accounts/reset-password/Ng/d4ejhp-6ddda57d84ee057964dd673c61bac385/ HTTP/1.1" 200 81 249 
+2026-02-22 12:49:37,486 WARNING Bad Request: /api/v1/user-accounts/reset-password/Ng/d4ejhp-6ddda57d84ee057964dd673c61bac385/ 249 
+2026-02-22 12:49:37,486 WARNING "PUT /api/v1/user-accounts/reset-password/Ng/d4ejhp-6ddda57d84ee057964dd673c61bac385/ HTTP/1.1" 400 33 249 
+2026-02-22 14:04:51,893 INFO Watching for file changes with StatReloader 681 
+2026-02-22 14:05:01,957 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-22 14:05:30,793 ERROR [ErrorDetail(string='Token is not valid or expired', code='invalid')] 46 
+Traceback (most recent call last):
+  File "E:\RestApiYoutube\JWTAuthDRFResetEmailLink\auth_api_project\authx\views\user_reset_password_view.py", line 42, in put
+    serializer.save()
+    ~~~~~~~~~~~~~~~^^
+  File "E:\RestApiYoutube\JWTAuthDRFResetEmailLink\auth_api_project\authx\serializer\user_reset_password_serializer.py", line 104, in save
+    raise serializers.ValidationError('Token is not valid or expired')
+rest_framework.exceptions.ValidationError: [ErrorDetail(string='Token is not valid or expired', code='invalid')]
+2026-02-22 14:05:30,795 ERROR Internal Server Error: /api/v1/user-accounts/reset-password/Ng/d4en4d-aab48470b015a39f6e588a08baaf925199/ 249 
+2026-02-22 14:05:30,796 ERROR "PUT /api/v1/user-accounts/reset-password/Ng/d4en4d-aab48470b015a39f6e588a08baaf925199/ HTTP/1.1" 500 76 249 
+2026-02-22 14:05:44,556 WARNING Not Found: /api/v1/user-accounts/reset-password/Ng/ 249 
+2026-02-22 14:05:44,557 WARNING "PUT /api/v1/user-accounts/reset-password/Ng/ HTTP/1.1" 404 4631 249 
+2026-02-22 14:06:03,084 INFO "PUT /api/v1/user-accounts/reset-password/Ng/d4en4d-aab48470b015a39f6e588a08baaf9251/ HTTP/1.1" 200 81 249 
+2026-02-22 14:07:47,781 ERROR [ErrorDetail(string='Token is not valid or expired', code='invalid')] 46 
+Traceback (most recent call last):
+  File "E:\RestApiYoutube\JWTAuthDRFResetEmailLink\auth_api_project\authx\views\user_reset_password_view.py", line 42, in put
+    serializer.save()
+    ~~~~~~~~~~~~~~~^^
+  File "E:\RestApiYoutube\JWTAuthDRFResetEmailLink\auth_api_project\authx\serializer\user_reset_password_serializer.py", line 104, in save
+    raise serializers.ValidationError('Token is not valid or expired')
+rest_framework.exceptions.ValidationError: [ErrorDetail(string='Token is not valid or expired', code='invalid')]
+2026-02-22 14:07:47,784 ERROR Internal Server Error: /api/v1/user-accounts/reset-password/Ng/d4en4d-aab48470b015a39f6e588a08baaf9251/ 249 
+2026-02-22 14:07:47,785 ERROR "PUT /api/v1/user-accounts/reset-password/Ng/d4en4d-aab48470b015a39f6e588a08baaf9251/ HTTP/1.1" 500 76 249 
+2026-02-22 14:08:01,481 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-22 14:08:30,742 ERROR [ErrorDetail(string='Token is not valid or expired', code='invalid')] 46 
+Traceback (most recent call last):
+  File "E:\RestApiYoutube\JWTAuthDRFResetEmailLink\auth_api_project\authx\views\user_reset_password_view.py", line 42, in put
+    serializer.save()
+    ~~~~~~~~~~~~~~~^^
+  File "E:\RestApiYoutube\JWTAuthDRFResetEmailLink\auth_api_project\authx\serializer\user_reset_password_serializer.py", line 104, in save
+    raise serializers.ValidationError('Token is not valid or expired')
+rest_framework.exceptions.ValidationError: [ErrorDetail(string='Token is not valid or expired', code='invalid')]
+2026-02-22 14:08:30,743 ERROR Internal Server Error: /api/v1/user-accounts/reset-password/Ng/d4en9d-753e2bb05e9292aeac6775bb078002de99/ 249 
+2026-02-22 14:08:30,744 ERROR "PUT /api/v1/user-accounts/reset-password/Ng/d4en9d-753e2bb05e9292aeac6775bb078002de99/ HTTP/1.1" 500 76 249 
+2026-02-22 14:08:38,653 INFO "PUT /api/v1/user-accounts/reset-password/Ng/d4en9d-753e2bb05e9292aeac6775bb078002de/ HTTP/1.1" 200 81 249 
+2026-02-22 14:08:41,542 ERROR [ErrorDetail(string='Token is not valid or expired', code='invalid')] 46 
+Traceback (most recent call last):
+  File "E:\RestApiYoutube\JWTAuthDRFResetEmailLink\auth_api_project\authx\views\user_reset_password_view.py", line 42, in put
+    serializer.save()
+    ~~~~~~~~~~~~~~~^^
+  File "E:\RestApiYoutube\JWTAuthDRFResetEmailLink\auth_api_project\authx\serializer\user_reset_password_serializer.py", line 104, in save
+    raise serializers.ValidationError('Token is not valid or expired')
+rest_framework.exceptions.ValidationError: [ErrorDetail(string='Token is not valid or expired', code='invalid')]
+2026-02-22 14:08:41,543 ERROR Internal Server Error: /api/v1/user-accounts/reset-password/Ng/d4en9d-753e2bb05e9292aeac6775bb078002de/ 249 
+2026-02-22 14:08:41,544 ERROR "PUT /api/v1/user-accounts/reset-password/Ng/d4en9d-753e2bb05e9292aeac6775bb078002de/ HTTP/1.1" 500 76 249 
+2026-02-22 14:09:00,174 INFO Watching for file changes with StatReloader 681 
+2026-02-22 14:09:15,109 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-22 14:11:55,275 ERROR [ErrorDetail(string='Token is not valid or expired', code='invalid')] 46 
+Traceback (most recent call last):
+  File "E:\RestApiYoutube\JWTAuthDRFResetEmailLink\auth_api_project\authx\views\user_reset_password_view.py", line 42, in put
+    serializer.save()
+    ~~~~~~~~~~~~~~~^^
+  File "E:\RestApiYoutube\JWTAuthDRFResetEmailLink\auth_api_project\authx\serializer\user_reset_password_serializer.py", line 104, in save
+    raise serializers.ValidationError('Token is not valid or expired')
+rest_framework.exceptions.ValidationError: [ErrorDetail(string='Token is not valid or expired', code='invalid')]
+2026-02-22 14:11:55,277 ERROR Internal Server Error: /api/v1/user-accounts/reset-password/Ng/d4enbf-ddb488485147c1350000a612a631ad16KK/ 249 
+2026-02-22 14:11:55,278 ERROR "PUT /api/v1/user-accounts/reset-password/Ng/d4enbf-ddb488485147c1350000a612a631ad16KK/ HTTP/1.1" 500 76 249 
+2026-02-24 13:10:12,381 INFO Watching for file changes with StatReloader 681 
+2026-02-24 13:10:44,132 INFO Watching for file changes with StatReloader 681 
+2026-02-24 13:10:54,380 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-24 13:11:33,610 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-24 13:11:39,731 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailLink\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-24 13:11:40,647 INFO Watching for file changes with StatReloader 681 
+2026-02-24 13:11:42,031 INFO E:\RestApiYoutube\JWTAuthDRFResetEmailLink\auth_api_project\authx\views\user_reset_password_view.py changed, reloading. 265 
+2026-02-24 13:11:42,631 INFO Watching for file changes with StatReloader 681 
+2026-02-24 13:12:08,260 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-24 13:12:10,530 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
+2026-02-24 13:12:12,312 INFO "POST /api/v1/user-accounts/email-send-reset-password/ HTTP/1.1" 200 102 249 
